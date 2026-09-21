@@ -13,6 +13,8 @@ def main():
         sys.exit(0)
     except Exception as e:
         import traceback
+import utils.transport
+import utils.session
         err = f"[Crypt Survivor] Crash detected:\n{traceback.format_exc()}"
         print(f"\n{err}")
         try:
